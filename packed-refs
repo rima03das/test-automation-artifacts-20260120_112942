@@ -1,0 +1,19 @@
+# pack-refs with: peeled fully-peeled sorted 
+1694fdf0e66b5032504fa50b366dcb0654680ac0 refs/remotes/origin/AI-Powered-Automation
+1694fdf0e66b5032504fa50b366dcb0654680ac0 refs/remotes/origin/Automation-Test
+879fb5d6c4ca23dd95f56b3e5c403e76e565da46 refs/remotes/origin/Development
+d676076c903036774717c928a11027c1e05227e9 refs/remotes/origin/Master
+b967ebea68828ede4278fecd5a2675bb3b9a3c9d refs/remotes/origin/feature/AAIA-1-infin8-test-automation-redesign
+5dd9fe9e37255b756ccc72f884be484fb90dbbeb refs/remotes/origin/feature/AAIA-39-page-object-element-generation
+68bbf19f2a3d9e8f9e28cbc499b6cfa9639603d8 refs/remotes/origin/feature/IN-129-fe-allow-user-to-create-deals-manually-or-clone-a-deal-through-the-deal-creation-form
+0e27310277e854b3bb5f01ac38e1b61ef5dbba27 refs/remotes/origin/feature/IN-131-contacts-management
+319d3092608d20d7d1d29f1c043141fd3247d86c refs/remotes/origin/feature/IN-17-account-management
+758aac67ee878dbf4f728df2ef8fdb8904e011d2 refs/remotes/origin/feature/IN-18-master-data-management
+0319936945fd73a94ae560c9ab10d73772ae5085 refs/remotes/origin/feature/IN-698-notes-module
+147dcf5ab54bfa42cc0e163f97f364bb9b7a2aba refs/remotes/origin/feature/IN-710-fn-creation-editing-versioning-and-visibility-of-notes-on-a-contact
+68060368cffc019ba973815352db9ff1645caf86 refs/remotes/origin/feature/IN-729-document-management-module
+6a6579b31b908fee6076c654acdf1fa09a733339 refs/remotes/origin/feature/IN-754-task-management-dashboard
+f9946cbdd5d129423e103954c74c5e9b67566763 refs/remotes/origin/feature/IN-755-user-dashboard
+15fbd02da7144775e82000b77e7f7bf81002fb6a refs/remotes/origin/feature/IN-834-delete-duplicate-files
+526449e9520625c4f2825baf7d8816c6eb1ce35d refs/remotes/origin/feature/IN-835-feature-file-step-definition-page-file-and-test-data-preparation-and-coding-login
+1da41557d889c9ce3056eff936cd18e1fbdb1f58 refs/tags/old-implementation
