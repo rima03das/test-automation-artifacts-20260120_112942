@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = git@github.com:Infin8-V2/Infin8v2-QA-Automation.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "Development"]
+	remote = origin
+	merge = refs/heads/Development
